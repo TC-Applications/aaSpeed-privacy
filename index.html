@@ -12,41 +12,45 @@ a{color:#ff6a1a}
 </head>
 <body>
 <h1>Privacy Policy for aaSpeed</h1>
-<p><small>Effective: 30 August 2026 — App: aaSpeed (com.tcapps.aaspeed) & aaSpeed Pro (com.tcapps.aaspeedpro)</small></p>
+<p><small>Effective: 17 December 2026 — Apps: aaSpeed (com.tcapps.aaspeed) &amp; aaSpeed Auto (com.tcapps.aaspeedauto)</small></p>
 
-<p><strong>Summary:</strong> aaSpeed does not collect, store, or transmit any personal data off your device. No analytics, no ads, no tracking.</p>
+<p><strong>Summary:</strong> aaSpeed has no account, no ads and no analytics, and the developer operates no server. Speed is calculated on-device. Map, destination search and navigation features send limited data to the third-party services below, only when you use them.</p>
 
 <h2>Location Data</h2>
 <ul>
-<li><strong>What:</strong> Precise GPS location to calculate speed (mph / km/h) and GPS accuracy (±m).</li>
+<li><strong>What:</strong> Precise GPS location to calculate speed (mph / km/h), GPS accuracy (±m), and your position and heading on the map.</li>
 <li><strong>How:</strong> Google Play Services FusedLocationProvider with high accuracy.</li>
-<li><strong>Where processed:</strong> Entirely on-device. No server.</li>
-<li><strong>Storage:</strong> Speed held in memory only while foreground service runs. No history saved to disk.</li>
-<li><strong>Transmission:</strong> Location never leaves your phone. No upload, no sharing.</li>
+<li><strong>Where processed:</strong> Speed and map position are processed on-device. The developer operates no server and receives no location data.</li>
+<li><strong>Storage:</strong> Speed held in memory only while the foreground service runs. No location history is saved to disk or sent anywhere else.</li>
+<li><strong>Transmission:</strong> Only when you use the map, search or navigation, over HTTPS:
+  <ul>
+  <li><strong>OpenFreeMap</strong> (tiles.openfreemap.org) serves the map style and tiles; tile requests reveal the map area being viewed.</li>
+  <li><strong>OpenStreetMap Nominatim</strong> (nominatim.openstreetmap.org) receives your typed destination search plus an approximate area (about ±0.25°) around your last GPS fix, so nearby results rank first.</li>
+  <li><strong>GraphHopper</strong> (graphhopper.com) receives your precise route start point, destination point and your own GraphHopper API key when you request directions, so it can calculate the route.</li>
+  </ul>
+  Nothing is sent for any other purpose, and nothing is sold.</li>
+<li><strong>API key:</strong> Your GraphHopper key is stored only on your device and sent only to GraphHopper to authenticate route requests.</li>
 <li><strong>Foreground service:</strong> Keeps GPS alive when phone in pocket / screen off for Android Auto. Notification: "Tracking speed for Android Auto".</li>
 <li><strong>Permissions:</strong> ACCESS_FINE_LOCATION, ACCESS_COARSE_LOCATION, FOREGROUND_SERVICE_LOCATION, POST_NOTIFICATIONS.</li>
 </ul>
 
 <h2>No Data Collection</h2>
-<p>No account, no name, email, or identifiers. No analytics or ad SDKs.</p>
+<p>No account, no name, email, or identifiers collected by the developer. No analytics or ad SDKs.</p>
 
-<h2>No Data Sharing</h2>
-<p>We do not sell or share data. There is no data to share.</p>
+<h2>Data Sharing</h2>
+<p>We do not sell data. The transfers to OpenFreeMap, Nominatim and GraphHopper described above, made only to serve the map, search or route you requested, are the only ones.</p>
 
 <h2>User Control</h2>
-<p>Revoke location anytime in Android Settings > Apps > aaSpeed > Permissions. Stop tracking by closing app or dismissing notification. Unit preference (mph/km/h) stored locally in SharedPreferences.</p>
+<p>Revoke location anytime in Android Settings &gt; Apps &gt; aaSpeed &gt; Permissions. Stop tracking by closing the app or dismissing the notification. Remove your GraphHopper key in the app's Map settings to turn navigation off. Preferences are stored locally in SharedPreferences; uninstalling removes them and the stored key.</p>
 
 <h2>Children</h2>
 <p>Not directed to children under 13.</p>
 
 <h2>Contact</h2>
 <p>Developer: TC-Applications<br>
-GitHub: <a href="https://github.com/TC-Applications/aaSpeed">TC-Applications/aaSpeed</a><br>
-Email: support@tcapps.co.uk (replace with your contact before publishing)</p>
-
-<p>Official URL for Play Console: <code>https://tc-applications.github.io/aaSpeed/privacy-policy</code> (after Pages enabled) or <code>https://tc-applications.github.io/aaSpeed/</code></p>
+GitHub: <a href="https://github.com/TC-Applications/aaSpeed">TC-Applications/aaSpeed</a></p>
 
 <hr>
-<p><small>Generated for aaSpeed GPS speedometer — on-device only.</small></p>
+<p><small>aaSpeed GPS speedometer and navigation — speed on-device, no developer server.</small></p>
 </body>
 </html>
